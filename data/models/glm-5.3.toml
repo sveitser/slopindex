@@ -19,9 +19,9 @@ name = "vLLM"
 url = "https://recipes.vllm.ai/zai-org/GLM-5.3"
 
 [api]
-hosts = 28
+hosts = 29
 source = "https://openrouter.ai/z-ai/glm-5.3#providers"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[api.offer]]
 host = "Wafer"
@@ -46,8 +46,9 @@ out = 2.058
 
 [[api.offer]]
 host = "Cloudflare"
-in = 0.45
-out = 2.0
+in = 0.75
+cached_in = 0.06
+out = 1.2
 
 [[api.offer]]
 host = "Decart"

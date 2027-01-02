@@ -73,11 +73,11 @@ unified_gb = 62.2
 experts_gb = 47.92
 row = "nemo-q8-gt-max"
 score = 70.8
-low = 68.3
-high = 73.3
+low = 68.2
+high = 73.4
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ3_S"
@@ -91,10 +91,10 @@ experts_gb = 35.61
 row = "nemogsq-iq3s"
 score = 68.77
 low = 66.7
-high = 70.8
+high = 70.9
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_XS"
@@ -124,11 +124,11 @@ unified_gb = 41.2
 experts_gb = 32.74
 row = "nemogsq-iq3xxs"
 score = 69.23
-low = 67.2
+low = 67.1
 high = 71.3
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_S"
@@ -142,10 +142,10 @@ experts_gb = 29.91
 row = "nemogsq-iq2s"
 score = 67.13
 low = 64.9
-high = 69.3
+high = 69.4
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_XXS"
@@ -159,10 +159,10 @@ experts_gb = 24.2
 row = "nemogsq-iq2xxs-max"
 score = 68.83
 low = 67.1
-high = 70.5
+high = 70.6
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "MLX MXFP4"

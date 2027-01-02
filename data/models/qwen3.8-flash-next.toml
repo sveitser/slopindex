@@ -70,11 +70,11 @@ unified_gb = 88.5
 experts_gb = 46.03
 row = "q38fn-q2"
 score = 60.07
-low = 58.2
+low = 58.1
 high = 62.0
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-IQ1_S"
@@ -87,11 +87,11 @@ unified_gb = 75.3
 experts_gb = 33.4
 row = "q38fn-iq1"
 score = 55.13
-low = 52.2
+low = 52.1
 high = 58.1
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "NVFP4"

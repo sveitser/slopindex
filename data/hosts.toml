@@ -43,9 +43,9 @@ attestation = "incomplete"
 attestation_url = "https://confidentialinference.net/attestation/prem"
 trust_tier = "app-e2ee"
 hardware = ["intel_tdx", "amd_sev_snp", "nvidia_cc"]
-models = 4
+models = 3
 source = "https://confidentialinference.net/providers/prem"
-checked = 2026-12-31
+checked = 2027-01-02
 
 [[host]]
 id = "adverserial"
@@ -88,13 +88,13 @@ checked = 2026-12-31
 id = "chutes"
 name = "Chutes"
 url = "https://chutes.ai"
-attestation = "unreachable"
+attestation = "failed"
 attestation_url = "https://confidentialinference.net/attestation/chutes"
 trust_tier = "tee-only"
 hardware = ["amd_sev_snp", "intel_tdx"]
 models = 27
 source = "https://confidentialinference.net/providers/chutes"
-checked = 2026-12-31
+checked = 2027-01-02
 
 [[host]]
 id = "near"

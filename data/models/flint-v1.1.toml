@@ -45,11 +45,11 @@ unified_gb = 34.2
 experts_gb = 22.97
 row = "flint-q4"
 score = 26.17
-low = 24.5
+low = 24.4
 high = 27.9
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "Q8_0"
@@ -63,10 +63,10 @@ experts_gb = 40.21
 row = "flint-q8"
 score = 22.47
 low = 19.5
-high = 25.4
+high = 25.5
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-Q2_K_XL"
@@ -79,11 +79,11 @@ unified_gb = 22.7
 experts_gb = 12.22
 row = "flint-q2"
 score = 21.13
-low = 18.2
+low = 18.1
 high = 24.1
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-IQ1_M"

@@ -23,9 +23,9 @@ name = "Ollama"
 url = "https://ollama.com/library/deepseek-v4.1-flash"
 
 [api]
-hosts = 34
+hosts = 35
 source = "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017#providers"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[api.offer]]
 host = "Ambient"
@@ -79,9 +79,3 @@ host = "venice"
 in = 0.3
 out = 1.2
 source = "https://confidentialinference.net/providers/venice"
-
-[[confidential]]
-host = "prem"
-in = 0.35
-out = 1.4
-source = "https://confidentialinference.net/providers/prem"

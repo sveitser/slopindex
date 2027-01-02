@@ -123,10 +123,10 @@ experts_gb = 35.08
 row = "quasar-q8"
 score = 59.73
 low = 57.8
-high = 61.6
+high = 61.7
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "Q8_0"
@@ -140,10 +140,10 @@ experts_gb = 35.08
 row = "qwen4-q8"
 score = 58.63
 low = 56.7
-high = 60.5
+high = 60.6
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "EXL3 4.04 bpw"
@@ -155,11 +155,11 @@ gpu_gb = 25.5
 unified_gb = 37.1
 row = "qwen4-exl3"
 score = 45.87
-low = 43.7
+low = 43.6
 high = 48.1
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ3_XXS"
@@ -172,11 +172,11 @@ unified_gb = 63.7
 experts_gb = 12.56
 row = "gsq-iq3xxs"
 score = 57.0
-low = 55.1
-high = 58.9
+low = 55.0
+high = 59.0
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO Q3_K_XL"
@@ -201,11 +201,11 @@ unified_gb = 42.3
 experts_gb = 20.75
 row = "quasar-q4xl"
 score = 57.07
-low = 55.2
+low = 55.1
 high = 59.0
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ3_S"
@@ -219,10 +219,10 @@ experts_gb = 13.57
 row = "gsq-iq3s"
 score = 56.27
 low = 53.3
-high = 59.2
+high = 59.3
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "QUASAR Q4_K_M"
@@ -235,11 +235,11 @@ unified_gb = 40.2
 experts_gb = 18.78
 row = "quasar-q4km"
 score = 57.13
-low = 54.2
+low = 54.1
 high = 60.1
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-Q4_K_XL"
@@ -304,11 +304,11 @@ unified_gb = 34.9
 experts_gb = 13.72
 row = "qwen4-q2"
 score = 56.43
-low = 53.5
+low = 53.4
 high = 59.4
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO Q3_K"
@@ -333,11 +333,11 @@ unified_gb = 62.6
 experts_gb = 11.53
 row = "gsq-q2kxl"
 score = 55.13
-low = 52.2
+low = 52.1
 high = 58.1
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "QUASAR IQ3_S"
@@ -385,10 +385,10 @@ experts_gb = 10.53
 row = "gsq-iq2s"
 score = 50.57
 low = 47.6
-high = 53.5
+high = 53.6
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO Q3_K_XXS"
@@ -413,11 +413,11 @@ unified_gb = 32.7
 experts_gb = 11.68
 row = "quasar-q2kxl"
 score = 49.43
-low = 46.5
+low = 46.4
 high = 52.4
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-IQ1_S"
@@ -430,11 +430,11 @@ unified_gb = 28.5
 experts_gb = 7.85
 row = "qwen4-iq1"
 score = 41.63
-low = 38.7
+low = 38.6
 high = 44.6
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "QUASAR IQ1_S"
@@ -448,10 +448,10 @@ experts_gb = 7.59
 row = "quasar-iq1s"
 score = 35.47
 low = 32.5
-high = 38.4
+high = 38.5
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "NVFP4"

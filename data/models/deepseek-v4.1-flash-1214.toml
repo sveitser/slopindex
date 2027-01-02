@@ -127,10 +127,10 @@ experts_gb = 191.14
 row = "dsf-q2kxl-max"
 score = 75.43
 low = 73.7
-high = 77.1
+high = 77.2
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-IQ1_S"
@@ -160,11 +160,11 @@ unified_gb = 302.9
 experts_gb = 156.88
 row = "dsf-iq2xxs"
 score = 72.77
-low = 70.9
+low = 70.8
 high = 74.7
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_XXS"
@@ -177,11 +177,11 @@ unified_gb = 251.8
 experts_gb = 132.39
 row = "dsfgsq-iq2xxs"
 score = 69.5
-low = 67.1
-high = 71.9
+low = 67.0
+high = 72.0
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ1_M"
@@ -195,10 +195,10 @@ experts_gb = 114.87
 row = "dsfgsq-iq1m-max"
 score = 67.53
 low = 65.8
-high = 69.2
+high = 69.3
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ1_S"
@@ -211,8 +211,8 @@ unified_gb = 216.8
 experts_gb = 97.67
 row = "dsfgsq-iq1s"
 score = 58.03
-low = 55.6
+low = 55.5
 high = 60.5
 provisional = true
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02

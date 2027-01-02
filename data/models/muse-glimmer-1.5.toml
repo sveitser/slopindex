@@ -55,7 +55,7 @@ url = "https://ollama.com/library/muse-glimmer-1.5"
 [api]
 hosts = 6
 source = "https://openrouter.ai/meta/muse-glimmer-1.5#providers"
-checked = 2026-12-29
+checked = 2027-01-02
 
 [[api.offer]]
 host = "Io Net"
@@ -87,6 +87,7 @@ out = 1.2
 
 [[api.offer]]
 host = "Inworld"
+precision = "nvfp4"
 in = 0.3
 cached_in = 0.04
 out = 1.2
@@ -121,11 +122,11 @@ gpu_gb = 33.3
 unified_gb = 34.7
 row = "muse15-q8"
 score = 68.77
-low = 66.9
+low = 66.8
 high = 70.7
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "UD-Q5_K_M"
@@ -154,10 +155,10 @@ unified_gb = 26.9
 row = "muse15-q5kxl"
 score = 69.03
 low = 67.1
-high = 70.9
+high = 71.0
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "NVFP4"
@@ -170,10 +171,10 @@ unified_gb = 21.4
 row = "muse15-nvfp4"
 score = 68.17
 low = 66.4
-high = 69.9
+high = 70.0
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "Ora 2.5bpw"
@@ -202,10 +203,10 @@ unified_gb = 15.8
 row = "muse15ora-3p1"
 score = 67.47
 low = 65.4
-high = 69.5
+high = 69.6
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ3_S"
@@ -233,11 +234,11 @@ gpu_gb = 20.0
 unified_gb = 20.8
 row = "muse15-q4"
 score = 65.37
-low = 63.5
+low = 63.4
 high = 67.3
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ3_XXS"
@@ -249,11 +250,11 @@ gpu_gb = 15.0
 unified_gb = 17.7
 row = "muse15gsq-iq3xxs"
 score = 66.2
-low = 64.3
-high = 68.1
+low = 64.2
+high = 68.2
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "Magnitude QAD IQ3_XXS"
@@ -266,10 +267,10 @@ unified_gb = 16.4
 row = "muse15mag-iq3xxs"
 score = 65.23
 low = 63.3
-high = 67.1
+high = 67.2
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_XS"
@@ -281,11 +282,11 @@ gpu_gb = 13.4
 unified_gb = 16.1
 row = "muse15gsq-iq2xs"
 score = 64.37
-low = 62.7
+low = 62.6
 high = 66.1
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "GSQ-RCO IQ2_S"
@@ -298,10 +299,10 @@ unified_gb = 16.9
 row = "muse15gsq-iq2s"
 score = 64.23
 low = 62.3
-high = 66.1
+high = 66.2
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "Magnitude QAD IQ2_XXS"
@@ -314,10 +315,10 @@ unified_gb = 13.7
 row = "muse15mag-iq2xxs"
 score = 56.87
 low = 54.8
-high = 58.9
+high = 59.0
 provisional = false
 source = "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
-checked = 2027-01-01
+checked = 2027-01-02
 
 [[build]]
 name = "vLLM NVFP4"
